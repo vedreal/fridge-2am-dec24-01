@@ -33,5 +33,5 @@ C3 "I run a witness protection program, and the snacks just relocated." (setup e
 # Winner
 The original candidate 7, unchanged after two rewrite rounds: it blames the
 owner's own 2 AM self (helpless fridge, guilty secret), the compressor oath
-is a fresh device-specific twist, and it is 12 words with the punchline on
+is a fresh device-specific twist, and it is 13 words with the punchline on
 the last word. Self-score vs rubric: 5/5/5/5/5.
